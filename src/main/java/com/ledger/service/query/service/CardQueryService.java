@@ -1,14 +1,14 @@
 package com.ledger.service.query.service;
 
-import com.system.transactionalbank.command.dao.entity.CardEntity;
-import com.system.transactionalbank.command.dao.repository.CardCommandRepository;
-import com.system.transactionalbank.command.mapper.CardCommandMapper;
-import com.system.transactionalbank.command.model.dto.CardCommandDto;
-import com.system.transactionalbank.query.mapper.CardQueryMapper;
-import com.system.transactionalbank.query.model.dto.CardQueryDto;
-import com.system.transactionalbank.query.repository.CardQueryRepository;
-import com.system.transactionalbank.shared.enumeration.Settled;
-import com.system.transactionalbank.shared.exception.CardNotFoundException;
+import com.ledger.service.command.dao.dto.CardCommandDto;
+import com.ledger.service.command.dao.entity.CardEntity;
+import com.ledger.service.command.dao.repository.CardRepository;
+import com.ledger.service.command.exception.CardNotFoundException;
+import com.ledger.service.command.mapper.CardCommandMapper;
+import com.ledger.service.enums.Settled;
+import com.ledger.service.query.dto.CardQueryDto;
+import com.ledger.service.query.mapper.CardQueryMapper;
+import com.ledger.service.query.repository.CardQueryRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -16,13 +16,16 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
+import static com.ledger.service.enums.Settled.NO_RECEIVER;
+import static com.ledger.service.enums.Settled.NO_SENDER;
+
 @Service
 @RequiredArgsConstructor
 public class CardQueryService {
 
     private final CardQueryRepository cardQueryRepository;
     private final CardQueryMapper cardQueryMapper;
-    private final CardCommandRepository cardCommandRepository;
+    private final CardRepository cardCommandRepository;
     private final CardCommandMapper cardCommandMapper;
 
     public CardQueryDto findById(Long id) {

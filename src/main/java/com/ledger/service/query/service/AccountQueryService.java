@@ -1,13 +1,12 @@
 package com.ledger.service.query.service;
 
-
-import com.system.transactionalbank.command.dao.entity.AccountEntity;
-import com.system.transactionalbank.command.dao.repository.AccountCommandRepository;
-import com.system.transactionalbank.command.mapper.AccountCommandMapper;
-import com.system.transactionalbank.query.mapper.AccountQueryMapper;
-import com.system.transactionalbank.query.model.dto.AccountQueryDto;
-import com.system.transactionalbank.query.repository.AccountQueryRepository;
-import com.system.transactionalbank.shared.exception.AccountNotFoundException;
+import com.ledger.service.command.dao.entity.AccountEntity;
+import com.ledger.service.command.dao.repository.AccountCommandRepository;
+import com.ledger.service.command.exception.AccountNotFoundException;
+import com.ledger.service.command.mapper.AccountCommandMapper;
+import com.ledger.service.query.dto.AccountQueryDto;
+import com.ledger.service.query.mapper.AccountQueryMapper;
+import com.ledger.service.query.repository.AccountQueryRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

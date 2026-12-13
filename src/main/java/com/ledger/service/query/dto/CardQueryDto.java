@@ -1,10 +1,10 @@
 package com.ledger.service.query.dto;
 
-import com.system.transactionalbank.command.model.dto.AccountCommandDto;
-import com.system.transactionalbank.shared.Dto;
-import com.system.transactionalbank.shared.enumeration.CardTypeFunction;
-import com.system.transactionalbank.shared.enumeration.CardTypeNetwork;
-import com.system.transactionalbank.shared.enumeration.Currency;
+import com.ledger.service.command.dao.dto.AccountCommandDto;
+import com.ledger.service.command.dao.dto.Dto;
+import com.ledger.service.enums.CardTypeFunction;
+import com.ledger.service.enums.CardTypeNetwork;
+import com.ledger.service.enums.Currency;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.EqualsAndHashCode;

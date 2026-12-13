@@ -1,9 +1,9 @@
 package com.ledger.service.query;
 
-import com.system.transactionalbank.query.model.dto.AccountQueryDto;
-import com.system.transactionalbank.query.model.dto.TransactionQueryDto;
-import com.system.transactionalbank.query.service.AccountQueryService;
-import com.system.transactionalbank.query.service.TransactionQueryService;
+import com.ledger.service.query.dto.AccountQueryDto;
+import com.ledger.service.query.dto.TransactionQueryDto;
+import com.ledger.service.query.service.AccountQueryService;
+import com.ledger.service.query.service.TransactionQueryService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.RequiredArgsConstructor;

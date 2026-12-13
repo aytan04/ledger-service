@@ -1,7 +1,7 @@
 package com.ledger.service.query;
 
-import com.system.transactionalbank.query.model.dto.CardQueryDto;
-import com.system.transactionalbank.query.service.CardQueryService;
+import com.ledger.service.query.dto.CardQueryDto;
+import com.ledger.service.query.service.CardQueryService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.RequiredArgsConstructor;

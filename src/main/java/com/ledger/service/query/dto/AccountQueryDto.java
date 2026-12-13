@@ -1,6 +1,6 @@
 package com.ledger.service.query.dto;
 
-import com.system.transactionalbank.shared.Dto;
+import com.ledger.service.command.dao.dto.Dto;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.EqualsAndHashCode;

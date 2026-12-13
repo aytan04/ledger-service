@@ -1,7 +1,7 @@
 package com.ledger.service.query.mapper;
 
-import com.system.transactionalbank.command.model.dto.CardCommandDto;
-import com.system.transactionalbank.query.model.dto.CardQueryDto;
+import com.ledger.service.command.dao.dto.CardCommandDto;
+import com.ledger.service.query.dto.CardQueryDto;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 import org.mapstruct.ReportingPolicy;

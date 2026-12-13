@@ -1,6 +1,6 @@
 package com.ledger.service.query.repository;
 
-import com.system.transactionalbank.query.model.dto.TransactionQueryDto;
+import com.ledger.service.query.dto.TransactionQueryDto;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.data.redis.core.SetOperations;
