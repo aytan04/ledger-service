@@ -4,14 +4,13 @@ import com.ledger.service.command.dao.dto.AccountCommandDto;
 import com.ledger.service.command.dao.entity.AccountEntity;
 import com.ledger.service.command.dao.repository.AccountCommandRepository;
 import com.ledger.service.command.dao.repository.TransactionRepository;
+import com.ledger.service.command.exception.AccountNotFoundException;
 import com.ledger.service.command.mapper.AccountCommandMapper;
+import com.ledger.service.enums.Status;
 import com.ledger.service.validation.UpdateUtils;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-
-import javax.net.ssl.SSLEngineResult;
-import javax.security.auth.login.AccountNotFoundException;
 
 @Service
 @RequiredArgsConstructor
@@ -56,7 +55,7 @@ public class AccountCommandService {
     @Transactional
     public AccountCommandDto closeAccount(Long id) {
         AccountEntity accountEntity = findById(id);
-        accountEntity.setStatus(SSLEngineResult.Status.CLOSED);
+        accountEntity.setStatus(Status.CLOSED);
         return accountCommandMapper.toAccountCommandDto(accountCommandRepository.save(accountEntity));
     }
 }
