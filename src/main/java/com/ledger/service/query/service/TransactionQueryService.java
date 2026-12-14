@@ -1,12 +1,12 @@
 package com.ledger.service.query.service;
 
-import com.system.transactionalbank.command.dao.entity.TransactionEntity;
-import com.system.transactionalbank.command.dao.repository.TransactionCommandRepository;
-import com.system.transactionalbank.command.mapper.TransactionCommandMapper;
-import com.system.transactionalbank.query.mapper.TransactionQueryMapper;
-import com.system.transactionalbank.query.model.dto.TransactionQueryDto;
-import com.system.transactionalbank.query.repository.TransactionQueryRepository;
-import com.system.transactionalbank.shared.exception.TransactionNotFoundException;
+import com.ledger.service.command.dao.entity.TransactionEntity;
+import com.ledger.service.command.dao.repository.TransactionRepository;
+import com.ledger.service.command.exception.TransactionNotFoundException;
+import com.ledger.service.command.mapper.TransactionCommandMapper;
+import com.ledger.service.query.dto.TransactionQueryDto;
+import com.ledger.service.query.mapper.TransactionQueryMapper;
+import com.ledger.service.query.repository.TransactionQueryRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -17,7 +17,7 @@ import java.util.List;
 public class TransactionQueryService {
 
     private final TransactionQueryRepository transactionQueryRepository;
-    private final TransactionCommandRepository transactionCommandRepository;
+    private final TransactionRepository transactionCommandRepository;
     private final TransactionQueryMapper transactionQueryMapper;
     private final TransactionCommandMapper transactionCommandMapper;
 

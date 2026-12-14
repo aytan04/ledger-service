@@ -1,9 +1,9 @@
 package com.ledger.service.command.controller;
 
-import com.system.transactionalbank.command.model.dto.AccountCommandDto;
-import com.system.transactionalbank.command.model.dto.CardCommandDto;
-import com.system.transactionalbank.command.service.CardCommandService;
-import com.system.transactionalbank.shared.util.kafka.KafkaProducer;
+import com.ledger.service.command.dao.dto.AccountCommandDto;
+import com.ledger.service.command.dao.dto.CardCommandDto;
+import com.ledger.service.command.service.CardCommandService;
+import com.ledger.service.kafka.KafkaProducer;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.RequiredArgsConstructor;

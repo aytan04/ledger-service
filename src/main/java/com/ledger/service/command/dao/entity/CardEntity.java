@@ -1,10 +1,10 @@
 package com.ledger.service.command.dao.entity;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.system.transactionalbank.shared.enumeration.CardTypeFunction;
-import com.system.transactionalbank.shared.enumeration.CardTypeNetwork;
-import com.system.transactionalbank.shared.enumeration.Currency;
-import com.system.transactionalbank.shared.enumeration.Settled;
+import com.ledger.service.enums.CardTypeFunction;
+import com.ledger.service.enums.CardTypeNetwork;
+import com.ledger.service.enums.Currency;
+import com.ledger.service.enums.Settled;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
